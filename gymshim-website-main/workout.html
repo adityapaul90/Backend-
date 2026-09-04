@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout+ | Gymshim</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="workout.css">
+    <link rel="stylesheet" href="booking.css">
+    
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    
+</head>
+<body>
+  <script src="navbar.js"></script>
+
+<!-- HERO -->
+<!-- HERO -->
+<section class="workout-hero">
+
+  <canvas id="gymBgCanvas" class="gym-bg-canvas"></canvas>
+
+  <div class="wpk-triptych">
+    <video class="wpk-triptych-video" autoplay muted loop playsinline poster="assets/images/reel-1-poster.jpg">
+      <source src="assets/video/reel-1.mp4" type="video/mp4">
+    </video>
+    <video class="wpk-triptych-video" autoplay muted loop playsinline poster="assets/images/reel-2-poster.jpg">
+      <source src="assets/video/reel-2.mp4" type="video/mp4">
+    </video>
+    <video class="wpk-triptych-video" autoplay muted loop playsinline poster="assets/images/reel-3-poster.jpg">
+      <source src="assets/video/reel-3.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="wpk-hero-overlay"></div>
+
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <span class="hero-tag">Workout+</span>
+  <h1>Digital Interactive Gym Trainer</h1>
+  <p>WorkoutPlus Kiosk (WPK) is an innovative digital, AI-powered interactive fitness training solution with gamification features — self-serviced, touchscreen-driven, and built for commercial, residential, and corporate fitness centres.</p>
+  <a href="booking.html" class="btn-primary">Book a Demo</a>
+</section>
+
+
+
+
+
+
+
+<!-- SCREENS SLIDER -->
+<section class="workout-screens" id="wpk-screens">
+  <div class="section-header reveal-up">
+    <span class="hero-tag">Inside the kiosk</span>
+    <h2>One touchscreen, the whole session</h2>
+  </div>
+
+  <div class="screens-slider reveal-up" id="screensSlider">
+    <button class="slider-arrow slider-arrow-prev" id="sliderPrev" type="button" aria-label="Previous screen">&#8249;</button>
+
+    <div class="slider-viewport">
+      <div class="slider-track" id="sliderTrack">
+
+        <article class="slider-slide">
+          <div class="slide-frame">
+            <img src="./assets/image/workout+1.png" alt="Kiosk home screen with face login, enquiry and top attended members" loading="lazy">
+          </div>
+          <div class="slide-copy">
+            <span class="slide-eyebrow">Step 01 — Arrive</span>
+            <h3>Gym Dashboard</h3>
+            <h4>Main Features:</h4>
+           
+            <ul>
+    <li>
+        
+       New Member can create the enquiry.
+
+    <li>
+        Top Members are getting displayed.
+    </li>
+
+    <li>
+        Members can login to there DashBoard by Using Face-Login .
+    </li>
+
+    <li>
+        Users can View & Excess all Public Workout Contents.
+    </li>
+    <li>
+      Promotional Ads are show in the Banner Section.
+    </li>
+</ul>
+
+
+
+      <h4 >The dashboard helps members access gym services, while banner ads promote brands and generate extra income for the gym owner.</h4>
+
+
+          </div>
+          
+        </article>
+
+        <article class="slider-slide">
+          <div class="slide-frame">
+            <img src="./assets/image/workout+2.png" alt="Workout planner calendar showing a month of scheduled activities" loading="lazy">
+          </div>
+          <div class="slide-copy">
+            <span class="slide-eyebrow">Step 02 — Plan</span>
+            <h3>Workout Card </h3>
+            <ul>
+            <li>
+              Select a date to view the scheduled workout for that day.
+            </li>
+            <li> View the exercise name, type, count, distance, and status.</li>
+            <li> Record sets, reps, and weight in KG or LBS.</li>
+            <li> Edit workout details and check the exercise completion status.</li>
+            <li> Mark workout report & track your progress</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="slider-slide">
+          <div class="slide-frame">
+            <img src="./assets/image/workout+3.png" alt="User dashboard for building a weekly routine from an exercise library" loading="lazy">
+          </div>
+          <div class="slide-copy">
+            <span class="slide-eyebrow">Step 03 — Build</span>
+            <h3>Strength Training – Key Feature</h3>
+              <li>Watch the video to learn the correct exercise movement.</li>
+              <li>Easily see which exercise you need to perform next.</li>
+              <li>Check which muscles are mainly worked during the exercise.</li>
+              <li>Identify whether it is bodyweight or another type of training.</li>
+              <li>Select different exercises based on your workout plan</li>
+
+          </div>
+        </article>
+
+        <!-- <article class="slider-slide">
+          <div class="slide-frame">
+            <img src="./assets/image/workout+4.png" alt="Guided strength training video with target muscle breakdown" loading="lazy">
+          </div>
+          <div class="slide-copy">
+            <span class="slide-eyebrow">Step 04 — Train</span>
+            <h3>User DashBoard</h3>
+            <li>
+              Search and browse different exercises from the exercise list.
+            </li>
+            <li>
+              Select a planner and choose the workout days.
+            </li>
+            <li>
+              Add exercises to the selected workout plan.
+            </li>
+            <li>
+              Set the number of sets, reps, and weight for each exercise.
+            </li>
+            <li>
+              Save and assign the completed workout plan to the user
+            </li>
+
+          </div>
+        </article> -->
+
+        <article class="slider-slide">
+          <div class="slide-frame">
+            <img src="./assets/image/workout+5.png" alt="Workout card for logging sets, reps and weight across the week" loading="lazy">
+          </div>
+          <div class="slide-copy">
+            <span class="slide-eyebrow">Step 04 — Log</span>
+            <h3>Workout Planner</h3>
+            <li>
+              View the active workout plan and remaining activities.
+            </li>
+            <li>
+              Check your workout progress using the progress percentage.  
+            </li>
+            <li>
+              Move between months and quickly select the current date.
+            </li>
+            <li>
+              View scheduled workout days and rest days on the calendar.
+            </li>
+            <li>
+              Tap a highlighted date to see the workout planned for that day.
+            </li>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <button class="slider-arrow slider-arrow-next" id="sliderNext" type="button" aria-label="Next screen">&#8250;</button>
+  </div>
+
+  <div class="slider-dots" id="sliderDots"></div>
+</section>
+
+<!-- FEATURE GRID 1 -->
+<section class="workout-features" id="wpk-features">
+  <div class="section-header reveal-up" id="featuresHeader">  
+    <span class="hero-tag">Why WPK</span>
+    <h2>Built for gyms that want more</h2>
+  </div>
+
+  <div class="workout-features-grid">
+    <div class="glass-card feature-card reveal-up">
+      <div class="plan-icon">📊</div>
+      <h3>Personalized Dashboard</h3>
+      <p>Every member gets a tailored view of their workouts, progress, and goals.</p>
+    </div>
+    <div class="glass-card feature-card reveal-up">
+      <div class="plan-icon">🛠️</div>
+      <h3>Reliable Support &amp; Assistance</h3>
+      <p>Dedicated support to keep the kiosk running smoothly, always.</p>
+    </div>
+    <div class="glass-card feature-card reveal-up">
+      <div class="plan-icon">💵</div>
+      <h3>Bonus Ad Revenue for Gyms</h3>
+      <p>Turn idle screen time into an extra income stream for your gym.</p>
+    </div>
+    <div class="glass-card feature-card reveal-up">
+      <div class="plan-icon">📦</div>
+      <h3>Tailor-made Packages</h3>
+      <p>Packages built around your gym's size, footfall, and budget.</p>
+    </div>
+    <div class="glass-card feature-card reveal-up">
+      <div class="plan-icon">📈</div>
+      <h3>Better RoI</h3>
+      <p>A smarter member experience that pays for itself over time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT SHOWCASE -->
+<section class="workout-showcase">
+
+
+  <div class="showcase-grid">
+    <div class="showcase-media reveal-up">
+      <div class="showcase-image-box" id="showcaseImageBox">
+        
+  <video id="showcaseVideo" class="showcase-video" autoplay muted loop playsinline>
+    <source src="assets/video/kiosk.mp4" type="video/mp4">
+  </video>
+        <!-- <span class="showcase-placeholder-icon">🖥️</span>
+        <span class="showcase-placeholder-label" id="showcaseLabel">Side View</span>
+        <span class="showcase-placeholder-hint">Drop image in — replace this box with &lt;img&gt;</span> -->
+      </div>
+      <!-- <div class="showcase-thumbs">
+        <button class="showcase-thumb active" data-view="Side View">Side View</button>
+        <button class="showcase-thumb" data-view="Top View">Top View</button>
+      </div> -->
+    </div>
+
+    <div class="showcase-copy reveal-up">
+      <span class="hero-tag">The kiosk</span>
+      <h2>A touchscreen your members will actually use</h2>
+      <p>Compact, self-serviced, and installed right on your gym floor — WPK combines interactive workouts with a display members engage with every visit.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURE GRID 2 — AD REVENUE -->
+<section class="workout-features workout-ad-section">
+  <div class="section-header reveal-up">
+    <span class="hero-tag">Ad Revenue for Gyms</span>
+    <h2>Screens that pay for themselves</h2>
+  </div>
+
+  <div class="workout-features-grid workout-ad-grid">
+    <div class="glass-card feature-card reveal-up">
+      <div class="plan-icon">💰</div>
+      <h3>Cost-effective</h3>
+      <p>No extra hardware spend — the kiosk you already have does double duty.</p>
+    </div>
+    <div class="glass-card feature-card reveal-up">
+      <div class="plan-icon">🎬</div>
+      <h3>True Multimedia</h3>
+      <p>Video, images, and interactive content, all on one screen.</p>
+    </div>
+    <div class="glass-card feature-card reveal-up">
+      <div class="plan-icon">📉</div>
+      <h3>Metrics &amp; Attribution</h3>
+      <p>See exactly how ads perform, backed by real usage data.</p>
+    </div>
+    <div class="glass-card feature-card reveal-up">
+      <div class="plan-icon">🎯</div>
+      <h3>Highly Targeted, Non-intrusive</h3>
+      <p>Reaches an engaged, fitness-focused audience without disrupting workouts.</p>
+    </div>
+    <div class="glass-card feature-card reveal-up">
+      <div class="plan-icon">🔄</div>
+      <h3>Flexibility &amp; Consistency</h3>
+      <p>Update campaigns anytime, with reliable delivery across every kiosk.</p>
+    </div>
+    <div class="glass-card feature-card reveal-up">
+      <div class="plan-icon">✨</div>
+      <h3>Captures Interest &amp; Stands Out</h3>
+      <p>An interactive screen draws attention traditional posters can't.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<!-- <section class="workout-cta">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="reveal-up">
+    <h2>Bring WPK to your gym floor</h2>
+    <p>See the kiosk in action and find out what it could mean for your members and your bottom line.</p>
+    <a href="booking.html" class="btn-primary">Book a Demo</a>
+  </div>
+</section> -->
+
+<footer class="footer">
+  <div class="footer-container">
+
+   <div class="footer-brand">
+  <a href="#" class="logo">GYMSHIM</a>
+  <p>Smart solutions to grow your gym business — more walk-ins, easier conversions, better retention.</p>
+ 
+<div class="footer-socials">
+  <a href="https://www.linkedin.com/company/gymshim/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+  <a href="https://www.facebook.com/GymshimSolutions" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+  <a href="https://www.instagram.com/gymshim_gos?utm_source=ig_web_button_share_sheet&igsi=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+</div>
+    </div>
+
+    <div class="footer-links">
+      <h4>Company</h4>
+     
+      <a href="workout.html">Workout+</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Services</h4>
+      <a href="workout.html">Workout+</a>
+      <a href="sales-kiosk.html">Sales Kiosk</a>
+         <a href="gos.html">GOS(Gym Operating System)</a>
+      <a href="digital-marketing.html">Advertisement</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Contact</h4>
+      <a href="tel:+919022282340">+91 9022282340</a>
+      <a href="tel:+917276160009">+91 7276160009</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Fitlyberty Pvt Ltd. All rights reserved.</p>
+  </div>
+</footer>
+<!-- .............................. -->
+
+
+<div class="booking-modal-overlay" id="bookingModalOverlay" aria-hidden="true"><div class="booking-modal-box" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle"><button class="booking-modal-close" id="bookingModalClose" aria-label="Close">&times;</button><div class="booking-modal-head"><h2 id="bookingModalTitle">Book a Demo</h2><p id="bookingModalSubtitle">Choose a demo type to get started.</p></div><div class="booking-step-indicator"><span class="step-dot active" id="stepDot1">1</span><span class="step-label active" id="stepLabel1">Type</span><span class="step-line" id="stepLine1"></span><span class="step-dot" id="stepDot2">2</span><span class="step-label" id="stepLabel2">Location</span><span class="step-line" id="stepLine2"></span><span class="step-dot" id="stepDot3">3</span><span class="step-label" id="stepLabel3">Date &amp; Time</span><span class="step-line" id="stepLine3"></span><span class="step-dot" id="stepDot4">4</span><span class="step-label" id="stepLabel4">Details</span></div><div class="booking-step-panel" data-step-panel="1"><h3 class="demo-type-heading">Select Demo Type</h3><div class="demo-type-grid" id="demoTypeGrid"><button class="demo-type-card" data-demo-type="CRM Kiosk" type="button"><span class="demo-type-icon">&#x1F4CB;</span><span class="demo-type-name">CRM Kiosk</span><span class="demo-type-desc">Manage leads, members &amp; follow-ups</span></button><button class="demo-type-card" data-demo-type="Workout+ Kiosk" type="button"><span class="demo-type-icon">&#x1F4AA;</span><span class="demo-type-name">Workout+ Kiosk</span><span class="demo-type-desc">Smart workout tracking &amp; scheduling</span></button><button class="demo-type-card" data-demo-type="Sales Kiosk" type="button"><span class="demo-type-icon">&#x1F4B0;</span><span class="demo-type-name">Sales Kiosk</span><span class="demo-type-desc">Boost sales with interactive displays</span></button><button class="demo-type-card" data-demo-type="Advertisement" type="button"><span class="demo-type-icon">&#x1F4FA;</span><span class="demo-type-name">Advertisement</span><span class="demo-type-desc">Digital signage &amp; promotional content</span></button></div><div class="booking-step-actions"><button class="btn-primary next-btn single-action" id="toStep2FromType" type="button" disabled>Continue</button></div></div><div class="booking-step-panel" data-step-panel="2" hidden><div class="location-form"><label>State *<select name="state" id="bookingState" required><option value="" disabled selected>Select your state</option></select></label><label>City *<select name="city" id="bookingCity" required disabled><option value="" disabled selected>Select your city</option></select></label></div><div class="booking-step-actions"><button class="btn-secondary" id="backToStep1FromLocation" type="button">Back</button><button class="btn-primary next-btn" id="toStep3FromLocation" type="button" disabled>Continue</button></div></div><div class="booking-step-panel" data-step-panel="3" hidden><div class="booking-modal-grid"><div class="calendar-panel"><div class="calendar-nav"><button class="calendar-nav-btn" id="prevMonthBtn" type="button">&#8249;</button><span class="calendar-month-label" id="calendarMonthLabel"></span><button class="calendar-nav-btn" id="nextMonthBtn" type="button">&#8250;</button></div><div class="calendar-weekdays"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span></div><div class="calendar-grid" id="calendarGrid"></div></div><div class="details-panel"><h3>Selected</h3><p class="selected-date-label placeholder" id="selectedDateLabel">Choose a date to see open times</p><div class="time-slot-grid" id="timeSlotGrid"></div></div></div><div class="booking-step-actions"><button class="btn-secondary" id="backToStep2FromTime" type="button">Back</button><button class="btn-primary next-btn" id="toStep4FromTime" type="button" disabled>Continue</button></div></div><div class="booking-step-panel" data-step-panel="4" hidden><div class="booking-modal-grid"><div class="form-panel"><form class="login-form" id="bookingForm" novalidate><label>Name *<input type="text" name="name" id="bookingName" required></label><label>Email *<input type="email" name="email" id="bookingEmail" required></label><label>Phone Number *<div class="phone-input"><span class="phone-code">+91</span><input type="tel" name="phone" id="bookingPhone" required placeholder="98765 43210"></div></label><label>Gym Name<input type="text" name="gymName" id="bookingGymName"></label></form></div><div class="booking-details-panel"><h3>Booking Details</h3><p class="booking-summary-title" id="bookingSummaryType">Online Demo</p><p class="booking-summary-location" id="bookingSummaryLocation"></p><p class="selected-date-label" id="bookingSummaryDateTime"></p><span class="detail-pill" id="bookingSummaryPill">30 min</span><div class="booking-summary-meta"><p>Online Meetup (Google Meet)</p><p>Gymshim</p><p>30 minutes</p></div><button class="details-toggle" id="detailsToggleBtn" type="button"><span id="detailsToggleText">More details</span> <span class="chevron">&#9662;</span></button><div class="details-expand" id="detailsExpand"><p>Duration: 30 minutes</p><p>Format: In-person at your gym, or video call</p><p>Free - no card required</p></div><p class="booking-agreement">By completing your booking, you agree to receive related phone notifications.</p><button class="btn-primary next-btn" id="submitBookingBtn" type="button">Book Now</button></div></div><div class="booking-step-actions"><button class="btn-secondary single-action" id="backToStep3FromDetails" type="button">Back</button></div></div><div class="booking-success" id="bookingSuccess"><div class="booking-success-icon">&#10003;</div><h3>You are booked!</h3><p id="bookingSuccessDetail">We will see you then. A confirmation has been sent to your email.</p><a class="btn-primary google-calendar-link" id="googleCalendarLink" href="#" target="_blank" rel="noopener">&#x1F4C5; Add to Google Calendar</a></div></div></div>
+
+<script src="gym-bg.js"></script>
+<script src="workout.js"></script>
+<script src="booking-locations.js"></script>
+<script src="booking.js"></script>
+</body>
+</html>

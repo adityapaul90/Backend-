@@ -1,0 +1,1365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gymshim | Gym Business Booster Plan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+     <!-- Fonts needed for the "Why It Works" features section copied from sales-kiosk.html -->
+     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+     <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"> -->
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="sales-kiosk.css">
+  <link rel="stylesheet" href="booking.css">
+  <link rel="stylesheet" href="gos-showcase.css">
+  <link rel="stylesheet" href="theme-toggle.css">
+<script src="theme-toggle.js"></script>
+
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.16/dist/lenis.css">
+<script src="https://unpkg.com/lenis@1.3.16/dist/lenis.min.js"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+</head>
+<body>
+      <script src="navbar.js"></script> 
+<div id="servicesOverlayMount"></div>
+<!-- <div class="services-overlay" id="servicesOverlay" aria-hidden="true">
+  <div class="services-overlay-backdrop" id="servicesOverlayBackdrop"></div>
+
+  <div class="services-overlay-panel" role="dialog" aria-modal="true" aria-labelledby="servicesOverlayTitle">
+    <div class="services-overlay-head">
+      <span id="servicesOverlayTitle" class="services-overlay-title">Products &amp; Services</span>
+      <button type="button" class="services-overlay-close" id="servicesOverlayClose" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+          <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="services-overlay-grid">
+
+      <a href="workout.html" class="services-card">
+        <span class="services-card-visual" aria-hidden="true">
+          <svg viewBox="0 0 100 60" width="72" height="44">
+            <g class="sv-workout-bar">
+              <rect x="20" y="27" width="60" height="6" rx="3" fill="var(--accent-1)"/>
+              <circle cx="18" cy="30" r="10" fill="none" stroke="var(--accent-2)" stroke-width="4" opacity="0.55"/>
+              <circle cx="82" cy="30" r="10" fill="none" stroke="var(--accent-2)" stroke-width="4" opacity="0.55"/>
+            </g>
+          </svg>
+        </span>
+        <span class="services-card-title">Workout+</span>
+        <span class="services-card-desc">Guided in-gym training flows for every member.</span>
+        <span class="services-card-btn">Open
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </a>
+
+      <a href="gos.html" class="services-card">
+        <span class="services-card-visual" aria-hidden="true">
+          <svg viewBox="0 0 100 60" width="72" height="44">
+            <rect class="sv-bar sv-bar1" x="14" y="20" width="10" height="30" rx="2" fill="var(--accent-1)"/>
+            <rect class="sv-bar sv-bar2" x="32" y="10" width="10" height="40" rx="2" fill="var(--accent-2)"/>
+            <rect class="sv-bar sv-bar3" x="50" y="24" width="10" height="26" rx="2" fill="var(--accent-1)"/>
+            <rect class="sv-bar sv-bar4" x="68" y="16" width="10" height="34" rx="2" fill="var(--accent-2)"/>
+          </svg>
+        </span>
+        <span class="services-card-title">GOS (Gym Operating System)</span>
+        <span class="services-card-desc">One live system for check-ins, schedules and payments.</span>
+        <span class="services-card-btn">Open
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </a>
+
+
+<a href="sales-kiosk.html" class="services-card">
+        <span class="services-card-visual" aria-hidden="true">
+          <svg viewBox="0 0 100 60" width="72" height="44">
+            <rect x="30" y="8" width="40" height="34" rx="4" fill="none" stroke="var(--accent-2)" stroke-width="3"/>
+            <rect x="44" y="46" width="12" height="6" rx="2" fill="var(--accent-2)" opacity="0.5"/>
+            <circle class="sv-ring sv-ring1" cx="50" cy="25" r="8" fill="none" stroke="var(--accent-1)" stroke-width="2"/>
+            <circle class="sv-ring sv-ring2" cx="50" cy="25" r="8" fill="none" stroke="var(--accent-1)" stroke-width="2"/>
+            <circle cx="50" cy="25" r="4" fill="var(--accent-1)"/>
+          </svg>
+        </span>
+        <span class="services-card-title">Sales Kiosk</span>
+        <span class="services-card-desc">Self-serve touchscreen that closes memberships on the spot.</span>
+        <span class="services-card-btn">Open
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </a>
+      <a href="digital-marketing.html" class="services-card">
+        <span class="services-card-visual" aria-hidden="true">
+          <svg viewBox="0 0 100 60" width="72" height="44">
+            <circle class="sv-ring sv-ring1" cx="50" cy="30" r="10" fill="none" stroke="var(--accent-2)" stroke-width="2"/>
+            <circle class="sv-ring sv-ring2" cx="50" cy="30" r="10"   ="none" stroke="var(--accent-2)" stroke-width="2"/>
+            <circle cx="50" cy="30" r="6" fill="var(--accent-1)"/>
+          </svg>
+        </span>
+        <span class="services-card-title">Advertisment</span>
+        <span class="services-card-desc">Reach more members, faster, across every channel.</span>
+        <span class="services-card-btn">Open
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </a>
+
+    </div>
+  </div>
+</div> -->
+
+<!-- .................... -->
+
+
+
+
+
+<!-- <div class="services-overlay" id="servicesOverlay" aria-hidden="true" data-lenis-prevent>
+  <div class="services-overlay-backdrop" id="servicesOverlayBackdrop"></div>
+
+  <div class="services-mega-panel" role="dialog" aria-modal="true" aria-labelledby="servicesOverlayTitle">
+    <button type="button" class="services-overlay-close" id="servicesOverlayClose" aria-label="Close">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <div class="services-mega-top">
+      <div class="services-mega-head">
+        <span class="services-mega-eyebrow" id="servicesOverlayTitle">Our Products</span>
+        <h2 class="services-mega-title">Powerful solutions for every part of <span class="services-mega-accent">your gym.</span></h2>
+        <p class="services-mega-sub">One ecosystem. Four powerful products.</p>
+      </div>
+      <div class="services-mega-trust">
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="currentColor"/></svg>
+        Trusted by <strong>5000+</strong> gyms across India
+      </div>
+    </div>
+
+    <div class="services-mega-grid">
+
+      <a href="workout.html" class="services-mega-card" data-glow="pink">
+        <span class="services-mega-num">01</span>
+        <span class="services-mega-icon-wrap">
+          <span class="services-mega-icon-floor"></span>
+          <svg class="services-mega-icon" viewBox="0 0 64 64" width="60" height="60">
+            <defs>
+              <linearGradient id="gradWorkout" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ff8fa3"/><stop offset="100%" stop-color="#d8234a"/>
+              </linearGradient>
+            </defs>
+            <circle cx="12" cy="32" r="9" fill="none" stroke="url(#gradWorkout)" stroke-width="4"/>
+            <circle cx="52" cy="32" r="9" fill="none" stroke="url(#gradWorkout)" stroke-width="4"/>
+            <rect x="18" y="28" width="28" height="8" rx="4" fill="url(#gradWorkout)"/>
+            <rect x="8" y="26" width="6" height="12" rx="2" fill="url(#gradWorkout)"/>
+            <rect x="50" y="26" width="6" height="12" rx="2" fill="url(#gradWorkout)"/>
+          </svg>
+        </span>
+        <div class="services-mega-card-headrow">
+          <h3>Workout+</h3>
+          <span class="services-mega-badge">AI Powered</span>
+        </div>
+        <p class="services-mega-desc">AI-guided workout experience for every member.</p>
+        <ul class="services-mega-features">
+          <li>Personalized Workouts</li>
+          <li>Exercise Library</li>
+          <li>Progress Tracking</li>
+          <li>Smart Analytics</li>
+        </ul>
+        <span class="services-mega-explore">Explore Workout+
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </a>
+
+      <a href="gos.html" class="services-mega-card" data-glow="cyan">
+        <span class="services-mega-num">02</span>
+        <span class="services-mega-icon-wrap">
+          <span class="services-mega-icon-floor"></span>
+          <svg class="services-mega-icon" viewBox="0 0 64 64" width="60" height="60">
+            <defs>
+              <linearGradient id="gradGosTop" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#7ee8f2"/><stop offset="100%" stop-color="#22d3ee"/>
+              </linearGradient>
+              <linearGradient id="gradGosSide" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#0e9aad"/><stop offset="100%" stop-color="#0b7e8e"/>
+              </linearGradient>
+            </defs>
+            <polygon points="32,6 54,18 32,30 10,18" fill="url(#gradGosTop)"/>
+            <polygon points="10,18 32,30 32,54 10,42" fill="url(#gradGosSide)"/>
+            <polygon points="54,18 32,30 32,54 54,42" fill="#0a6d7a"/>
+          </svg>
+        </span>
+        <div class="services-mega-card-headrow">
+          <h3>GOS (Gym Operating System)</h3>
+          <span class="services-mega-badge">All-in-One</span>
+        </div>
+        <p class="services-mega-desc">Complete gym management system for seamless operations.</p>
+        <ul class="services-mega-features">
+          <li>Member Management</li>
+          <li>Attendance Tracking</li>
+          <li>Payments &amp; Billing</li>
+          <li>Reports &amp; Analytics</li>
+        </ul>
+        <span class="services-mega-explore">Explore GOS
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </a>
+
+      <a href="sales-kiosk.html" class="services-mega-card" data-glow="purple">
+        <span class="services-mega-num">03</span>
+        <span class="services-mega-icon-wrap">
+          <span class="services-mega-icon-floor"></span>
+          <svg class="services-mega-icon" viewBox="0 0 64 64" width="60" height="60">
+            <defs>
+              <linearGradient id="gradKiosk" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#c9a8ff"/><stop offset="100%" stop-color="#9b5cff"/>
+              </linearGradient>
+            </defs>
+            <rect x="14" y="8" width="36" height="26" rx="4" fill="none" stroke="url(#gradKiosk)" stroke-width="3.5"/>
+            <rect x="19" y="13" width="26" height="16" rx="2" fill="url(#gradKiosk)" opacity="0.25"/>
+            <rect x="28" y="38" width="8" height="10" fill="url(#gradKiosk)"/>
+            <rect x="20" y="48" width="24" height="5" rx="2.5" fill="url(#gradKiosk)" opacity="0.6"/>
+          </svg>
+        </span>
+        <div class="services-mega-card-headrow">
+          <h3>Sales Kiosk</h3>
+          <span class="services-mega-badge">Self-Service</span>
+        </div>
+        <p class="services-mega-desc">Self-service touchscreen that closes memberships on the spot.</p>
+        <ul class="services-mega-features">
+          <li>Instant Signups</li>
+          <li>Digital Payments</li>
+          <li>Receipt Printing</li>
+          <li>Offers &amp; Upsells</li>
+        </ul>
+        <span class="services-mega-explore">Explore Sales Kiosk
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </a>
+
+      <a href="digital-marketing.html" class="services-mega-card" data-glow="orange">
+        <span class="services-mega-num">04</span>
+        <span class="services-mega-icon-wrap">
+          <span class="services-mega-icon-floor"></span>
+          <svg class="services-mega-icon" viewBox="0 0 64 64" width="60" height="60">
+            <defs>
+              <linearGradient id="gradAd" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ffc38a"/><stop offset="100%" stop-color="#ff8a3d"/>
+              </linearGradient>
+            </defs>
+            <rect x="10" y="26" width="14" height="12" rx="2" fill="url(#gradAd)"/>
+            <path d="M24 24 L42 14 V50 L24 40 Z" fill="url(#gradAd)"/>
+            <rect x="15" y="38" width="5" height="12" rx="1.5" fill="url(#gradAd)" opacity="0.7"/>
+            <path d="M46 22a10 10 0 010 20" fill="none" stroke="url(#gradAd)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M50 16a17 17 0 010 32" fill="none" stroke="url(#gradAd)" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+          </svg>
+        </span>
+        <div class="services-mega-card-headrow">
+          <h3>Advertisement</h3>
+          <span class="services-mega-badge">Grow Faster</span>
+        </div>
+        <p class="services-mega-desc">Digital marketing solutions to bring more members to your gym.</p>
+        <ul class="services-mega-features">
+          <li>Social Media Ads</li>
+          <li>WhatsApp Campaigns</li>
+          <li>Performance Boost</li>
+          <li>Lead Generation</li>
+        </ul>
+        <span class="services-mega-explore">Explore Advertisement
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </a>
+
+    </div>
+
+    <div class="services-mega-divider"></div>
+
+    <div class="services-mega-footer">
+      <div class="services-mega-foot-item">
+        <span class="services-mega-foot-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/></svg>
+        </span>
+        <span class="services-mega-foot-text"><strong>Secure &amp; Reliable</strong>Enterprise-grade security</span>
+      </div>
+      <div class="services-mega-foot-item">
+        <span class="services-mega-foot-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 18a4 4 0 01-1-7.9A5.5 5.5 0 0117 9a4.5 4.5 0 011 8.9"/></svg>
+        </span>
+        <span class="services-mega-foot-text"><strong>Always Updated</strong>Latest features &amp; updates</span>
+      </div>
+      <div class="services-mega-foot-item">
+        <span class="services-mega-foot-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 15v-3a8 8 0 0116 0v3"/><path d="M4 15a2 2 0 002 2h1v-5H6a2 2 0 00-2 2zM20 15a2 2 0 01-2 2h-1v-5h1a2 2 0 012 2z"/></svg>
+        </span>
+        <span class="services-mega-foot-text"><strong>24/7 Support</strong>We're here for you</span>
+      </div>
+      <div class="services-mega-foot-item">
+        <span class="services-mega-foot-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="5"/><path d="M8.5 12.5L6 22l6-3 6 3-2.5-9.5"/></svg>
+        </span>
+        <span class="services-mega-foot-text"><strong>Made in India</strong>For gyms, by gym experts</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+ -->
+
+<!-- <iframe src="services-mega.html" width="100%" height="100%" style="border:none;"></iframe> -->
+
+
+
+<section class="hero">
+    <button class="sound-toggle" id="soundToggle" aria-label="Toggle sound" size="12px">
+  🔇
+</button>
+<video class="hero-video" loop playsinline poster="assets/images/hero-poster.jpg">
+    <source src="assets/video/1stpage.mp4" type="video/mp4">
+      <img src="assets/image/banner_image.png" alt="Gymshim" class="logo-img">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-vignette"></div>
+    
+  <div class="hero-content">
+    
+  <!-- <span class="hero-tag hero-tag-top">Gym Business Booster Program</span> -->
+  <img src="assets/image/banner_image.png" alt="" class="hero-logo-overlay">
+  
+  <h1>Sell more memberships. <br> Keep every member.</h1>
+  <p class="hero-sub">
+   
+  </p>
+  <div class="hero-actions">
+    <!-- <a href="#book" class="btn-primary ">Book a Demo</a> -->
+    <a href="booking.html" class="btn-primary">Book a Demo</a>
+    <!-- <a href="#plans" class="btn-secondary">See how it works</a> -->
+  </div>
+</div>
+</section>
+
+
+<!-- Workout+ -->
+ <section class="workout-showcase">
+
+  <h2 class="product-name-shine workout-section-heading">Workout+</h2>
+
+  <div class="showcase-grid">
+    <div class="showcase-media reveal-up">
+      <div class="showcase-image-box" id="showcaseImageBox">
+        
+  <video id="showcaseVideo" class="showcase-video" autoplay muted loop playsinline>
+    <source src="assets/video/kiosk.mp4" type="video/mp4">
+  </video>
+        <!-- <span class="showcase-placeholder-icon">🖥️</span>
+        <span class="showcase-placeholder-label" id="showcaseLabel">Side View</span>
+        <span class="showcase-placeholder-hint">Drop image in — replace this box with &lt;img&gt;</span> -->
+      </div>
+      <!-- <div class="showcase-thumbs">
+        <button class="showcase-thumb active" data-view="Side View">Side View</button>
+        <button class="showcase-thumb" data-view="Top View">Top View</button>
+      </div> -->
+    </div>
+
+    <div class="showcase-copy reveal-up">
+           <span class="hero-tag">The kiosk</span>
+      <h2>A touchscreen your members will actually use</h2>
+      <p>Compact, self-serviced, and installed right on your gym floor — WPK combines interactive workouts with a display members engage with every visit.</p>
+      <div class="showcase-actions">
+        <a href="workout.html" class="btn-secondary">Explore More -></a>
+        <a href="booking.html" class="btn-primary">Book a Demo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     GOS — DEVICE SHOWCASE (page 3)
+     Copied as-is from gos.html — the pinned laptop + phone section
+     with the "Live sync" / "Real-time alerts" badges.
+     ============================================================ -->
+<section class="gos-section" id="showcase">
+  <div class="launch-showcase">
+  <div class="showcase-pin" id="showcasePin">
+
+    <div class="showcase-glow" aria-hidden="true"></div>
+
+    <h3 class="product-name-shine showcase-heading">Gym Software </h3>
+
+    <span class="showcase-badge showcase-badge-a js-float">● Live sync</span>
+    <span class="showcase-badge showcase-badge-b js-float">Real-time alerts</span>
+
+    <!-- LAPTOP MOCKUP — built with CSS (bezel, hinge, base) rather
+         than a modeled 3D asset, since no 3D model files exist for
+         this project. Tilts in 3D via mouse + scroll (see JS). -->
+    <div class="device device-laptop" id="deviceLaptop">
+      <div class="device-laptop-lid">
+        <div class="device-laptop-bezel">
+          <div class="device-laptop-cam"></div>
+          <div class="device-laptop-screen" id="laptopScreen">
+            <img class="dash-screenshot"
+                 src="assets/image/gos-dashboard2.png"
+                 alt="GymShim GOS home dashboard — active members, follow-ups, sales, and collections at a glance">
+          </div>
+        </div>
+      </div>
+      <div class="device-laptop-hinge"></div>
+      <div class="device-laptop-base"></div>
+    </div>
+
+    <!-- PHONE MOCKUP -->
+    <div class="device device-phone" id="devicePhone">
+      <div class="device-phone-frame">
+        <div class="device-phone-notch"></div>
+   <div class="device-phone-screen">
+          <img class="phone-screenshot" src="assets/image/gos-dashboard.png" alt="GymShim GOS mobile dashboard">
+        </div>
+      </div>
+      <div class="device-phone-shadow"></div>
+    </div>
+
+  </div>
+  </div>
+
+
+<!-- ============================================================
+     GOS — SOLUTION / COMPETITIVE EDGE (page 4)
+     Copied as-is from gos.html.
+     ============================================================ -->
+<div class="solution" id="solution">
+  <div class="solution-inner">
+    <div class="solution-copy">
+      <span class="launch-eyebrow js-reveal">The solution</span>
+      <h2 class="solution-title js-reveal">Give your business the <span class="launch-line-gradient">competitive edge</span></h2>
+      <p class="js-reveal">GymShim GOS is a one-of-a-kind fitness technology system designed to help gym owners streamline day-to-day activities and processes.</p>
+      <p class="js-reveal">The GOS Ecosystem assists gym owners in taking care of their logistics and keeps them ready to meet the changing lifestyle demands of their customers.</p>
+      <p class="js-reveal">India's #1 Gym Operating System — an ultimate solution to every problem affecting your gym, built to increase your funnel size, retention, and referrals, and sell memberships at a premium.</p>
+
+      <div class="showcase-actions js-reveal">
+        <a href="gos.html" class="btn-secondary">Explore More -></a>
+        <a href="booking.html" class="btn-primary">Book a Demo</a>
+         <a href="https://crm.gymshim.com/signin" target="_blank" class="btn-primary" style="background: var(--accent-3); border: 2px solid #3dff71"><span style="color: var(--accent-2)">Sign In</span></a>
+        
+      </div>
+    </div>
+
+    <div class="solution-card glass js-reveal">
+      <div class="solution-item">
+        <span class="solution-num">1</span>
+        <p>Increase <strong>Cash Flow</strong> with the help of in-house access controlled system.</p>
+      </div>
+      <div class="solution-item">
+        <span class="solution-num">2</span>
+        <p>Increase <strong>Conversions</strong> with the help of better enquiry management.</p>
+      </div>
+      <div class="solution-item">
+        <span class="solution-num">3</span>
+        <p>Increase <strong>Retention</strong> with the help of Follow up Engine / Pool feature.</p>
+      </div>
+      <div class="solution-item">
+        <span class="solution-num">4</span>
+        <p>Increase <strong>Member Engagement</strong> with reminders and app notifications.</p>
+      </div>
+      <div class="solution-item">
+        <span class="solution-num">5</span>
+        <p>Increase <strong>Admin Efficiency</strong> with easy-to-use, multipurpose CRM software.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ============================================================
+     WHY IT WORKS — FEATURES (page 6)
+     Copied as-is from sales-kiosk.html, placed right after the
+     Solution section (page 4).
+     ============================================================ -->
+<section class="skx-features skx-band" id="features">
+  <div class="skx-container">
+
+    <h2 class="product-name-shine workout-section-heading sales-kiosk-heading">Sales Kiosk</h2>
+
+    <div class="why-head">
+      <div class="why-head-visual reveal-up">
+        <div class="why-glow"></div>
+        <div class="kiosk-device">
+          <div class="kiosk-screen">
+            <img src="assets/image/sk.png" alt="GYMSHIM kiosk dashboard showing today's offer, plans, classes and stats" loading="lazy">
+          </div>
+          <div class="kiosk-stand"></div>
+          <div class="kiosk-base"></div>
+        </div>
+      </div>
+
+      <div class="why-head-copy reveal-up">
+        <span class="why-badge"><span class="why-badge-dot"></span>Why It Works</span>
+        <h2>Built to sell, not just to check people in.</h2>
+        <p>Everything your front desk does manually, the kiosk does automatically — around the clock.</p>
+      </div>
+    </div>
+
+    <div class="skx-features-grid">
+      <div class="skx-feature-card skx-tilt">
+        <div class="skx-feature-icon">🧑‍💼</div>
+        <h3>Less Staff Workload</h3>
+        <p>Plans, forms, payments and receipts — handled without a rep at the desk.</p>
+      </div>
+      <div class="skx-feature-card skx-tilt">
+        <div class="skx-feature-icon">📈</div>
+        <h3>Higher Conversion</h3>
+        <p>Limited-time offers and bundles surface automatically at the moment of decision.</p>
+      </div>
+      <div class="skx-feature-card skx-tilt">
+        <div class="skx-feature-icon">🧲</div>
+        <h3>Better Lead Capture</h3>
+        <p>Not ready to join? Name, phone and goals are saved for a same-day follow-up.</p>
+      </div>
+      <div class="skx-feature-card skx-tilt">
+        <div class="skx-feature-icon">🕐</div>
+        <h3>24/7 Membership Sales</h3>
+        <p>Sells memberships after hours and during rush, with zero staff involved.</p>
+      </div>
+      <div class="skx-feature-card skx-tilt">
+        <div class="skx-feature-icon">📊</div>
+        <h3>Analytics &amp; Insights</h3>
+        <p>Visitors, conversion rate, peak hours and top plans — tracked automatically.</p>
+      </div>
+      <div class="skx-feature-card skx-tilt">
+        <div class="skx-feature-icon">💰</div>
+        <h3>Lower Operating Costs</h3>
+        <p>One kiosk absorbs the busy-period workload of an extra front-desk hire.</p>
+      </div>
+      <div class="skx-feature-card skx-tilt">
+        <div class="skx-feature-icon">🏆</div>
+        <h3>A Sharper Brand Image</h3>
+        <p>A modern touchscreen at the door signals a gym worth joining before they even talk to staff.</p>
+      </div>
+    </div>
+
+    <div class="showcase-actions js-reveal" style="flex-direction: row; justify-content: center; align-items: center; margin: 56px auto 0;">
+      <a href="sales-kiosk.html" class="btn-secondary">Explore More -></a>
+      <a href="booking.html" class="btn-primary">Book a Demo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ADVERTISE WITH US — MEDIA OFFERINGS / SOFTWARE ADS /
+     IN-GYM PRODUCT SAMPLING (page 7)
+     Compact combined design, sits right after the Sales Kiosk
+     features section. Explore More opens the full advertisement
+     page (digital-marketing.html); Book a Demo opens the booking flow.
+     ============================================================ -->
+<section class="dmo-section" id="digital-marketing">
+  <div class="skx-container">
+    <h2 class="product-name-shine workout-section-heading">Advertisement</h2>
+    <div class="skx-section-head reveal-up" style="margin-bottom: 40px;">
+      <span class="skx-eyebrow">For Brand</span>
+      <h2>Turn gym floors into your brand's front row.</h2>
+      <p>Three ways to put your brand in front of members who are already paying attention.</p>
+    </div>
+
+    <div class="dmo-row">
+      <div class="dmo-strip skx-tilt reveal-up">
+        <div class="dmo-strip-media">
+          <video src="assets/video/resolute2mp4.mp4" autoplay muted loop playsinline preload="metadata"></video>
+          <span class="dmo-media-badge" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </span>
+        </div>
+        <div class="dmo-strip-body">
+          <span class="dmo-card-tag">Kiosk Advertising</span>
+          <h3>Media Offerings</h3>
+          <p>Video &amp; static ads on Workout Plus kiosks, right at check-in.</p>
+        </div>
+        <!-- <div class="dmo-strip-divider"></div>
+        <div class="dmo-strip-price"><strong>&#8377;5,000</strong><span>/ kiosk / mo</span></div> -->
+      </div>
+
+      <div class="dmo-strip skx-tilt reveal-up" style="--reveal-delay:.08s">
+        <div class="dmo-strip-media">
+          <img src="assets/image/wp2.png" alt="Gymshim Care in-app banner ad" loading="lazy">
+        </div>
+        <div class="dmo-strip-body">
+          <span class="dmo-card-tag">In-App Advertising</span>
+          <h3>Software Ads</h3>
+          <p>In-app banners &amp; branded WhatsApp workout reminders.</p>
+        </div>
+        <!-- <div class="dmo-strip-divider"></div>
+        <div class="dmo-strip-price"><strong>&#8377;5,000</strong><span>/ gym / mo</span></div> -->
+      </div>
+
+      <div class="dmo-strip skx-tilt reveal-up" style="--reveal-delay:.16s">
+        <div class="dmo-strip-media">
+          <img src="assets/image/HD_gymshim_photo_1.jpg" alt="In-gym sampling counter" loading="lazy">
+        </div>
+        <div class="dmo-strip-body">
+          <span class="dmo-card-tag">On-Ground Activation</span>
+          <h3>In-Gym Product Sampling</h3>
+          <p>Direct handouts &amp; live demos, 2–5 days a month.</p>
+        </div>
+        <!-- <div class="dmo-strip-divider"></div>
+        <div class="dmo-strip-price"><strong>&#8377;5,000</strong><span>/ gym / mo</span></div> -->
+      </div>
+    </div>
+
+    <div class="showcase-actions js-reveal" style="flex-direction: row; justify-content: center; align-items: center; margin: 40px auto 0;">
+      <a href="digital-marketing.html" class="btn-secondary">Explore More -></a>
+      <a href="booking.html" class="btn-primary">Book a Demo</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     TESTIMONIALS
+     ============================================================ -->
+<!-- ============================================================
+     TESTIMONIAL / GYM OWNER STORIES
+     ============================================================ -->
+
+<section class="testimonials">
+
+    <!-- ========================================================
+         LEFT SIDE
+         ======================================================== -->
+
+    <div class="testimonial-left">
+
+        <span class="testimonial-tag">
+            TESTIMONIAL
+        </span>
+
+        <h2>
+            What Gym Owners Say<br>
+            About Gymshim
+        </h2>
+
+
+        <!-- ====================================================
+             SMALL VIDEO GRID
+             ==================================================== -->
+
+        <div class="testimonial-grid">
+
+
+            <!-- VIDEO 1 -->
+            <button
+                class="testimonial-thumb active"
+                type="button"
+                data-video="assets/video/testimonial-1.mp4">
+
+                <video
+                    src="assets/video/testimonial-1.mp4"
+                    muted
+                    playsinline
+                    preload="metadata">
+                </video>
+
+                <!-- Play button -->
+                <span class="testimonial-play">
+                    ▶
+                </span>
+
+            </button>
+
+
+            <!-- VIDEO 2 -->
+            <button
+                class="testimonial-thumb"
+                type="button"
+                data-video="assets/video/testimonial-2.mp4">
+
+                <video
+                    src="assets/video/testimonial-2.mp4"
+                    muted
+                    playsinline
+                    preload="metadata">
+                </video>
+
+                <!-- Play button -->
+                <span class="testimonial-play">
+                    ▶
+                </span>
+
+            </button>
+
+
+            <!-- VIDEO 3 -->
+            <button
+                class="testimonial-thumb"
+                type="button"
+                data-video="assets/video/testimonial-8.mp4">
+
+                <video
+                    src="assets/video/testimonial-8.mp4"
+                    muted
+                    playsinline
+                    preload="metadata">
+                </video>
+
+                <!-- Play button -->
+                <span class="testimonial-play">
+                    ▶
+                </span>
+
+            </button>
+
+
+            <!-- VIDEO 4 -->
+            <button
+                class="testimonial-thumb"
+                type="button"
+                data-video="assets/video/testimonial-4.mp4">
+
+                <video
+                    src="assets/video/testimonial-4.mp4"
+                    muted
+                    playsinline
+                    preload="metadata">
+                </video>
+
+                <!-- Play button -->
+                <span class="testimonial-play">
+                    ▶
+                </span>
+
+            </button>
+
+
+            <!-- VIDEO 5 -->
+            <button
+                class="testimonial-thumb"
+                type="button"
+                data-video="assets/video/testimonial-5.mp4">
+
+                <video
+                    src="assets/video/testimonial-5.mp4"
+                    muted
+                    playsinline
+                    preload="metadata">
+                </video>
+
+                <!-- Play button -->
+                <span class="testimonial-play">
+                    ▶
+                </span>
+
+            </button>
+
+
+            <!-- VIDEO 6 -->
+            <button
+                class="testimonial-thumb"
+                type="button"
+                data-video="assets/video/testimonial-6.mp4">
+
+                <video
+                    src="assets/video/testimonial-6.mp4"
+                    muted
+                    playsinline
+                    preload="metadata">
+                </video>
+
+                <!-- Play button -->
+                <span class="testimonial-play">
+                    ▶
+                </span>
+
+            </button>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- ========================================================
+         RIGHT SIDE — MAIN VIDEO
+         ======================================================== -->
+
+    <div class="testimonial-main">
+
+        <video
+            id="testimonialMainVideo"
+            autoplay
+            muted
+            loop
+            playsinline
+            controls>
+
+            <source
+                src="assets/video/testimonial-1.mp4"
+                type="video/mp4">
+
+        </video>
+
+    </div>
+
+
+    <!-- ========================================================
+         MOBILE ONLY — SWIPEABLE VIDEO SLIDER
+         (the grid + main video above are hidden on mobile via
+          CSS; this slider replaces them under 600px only —
+          desktop/tablet are untouched)
+         ======================================================== -->
+
+    <div class="testimonial-mobile-slider">
+
+        <div class="testimonial-slide-track">
+
+            <div class="testimonial-slide">
+                <video src="assets/video/testimonial-1.mp4" loop playsinline controls preload="metadata"></video>
+            </div>
+
+            <div class="testimonial-slide">
+                <video src="assets/video/testimonial-2.mp4" loop playsinline controls preload="metadata"></video>
+            </div>
+
+            <div class="testimonial-slide">
+                <video src="assets/video/testimonial-8.mp4" loop playsinline controls preload="metadata"></video>
+            </div>
+
+            <div class="testimonial-slide">
+                <video src="assets/video/testimonial-4.mp4" loop playsinline controls preload="metadata"></video>
+            </div>
+
+            <div class="testimonial-slide">
+                <video src="assets/video/testimonial-5.mp4" loop playsinline controls preload="metadata"></video>
+            </div>
+
+            <div class="testimonial-slide">
+                <video src="assets/video/testimonial-6.mp4" loop playsinline controls preload="metadata"></video>
+            </div>
+
+        </div>
+
+        <div class="testimonial-dots">
+            <span class="testimonial-dot active"></span>
+            <span class="testimonial-dot"></span>
+            <span class="testimonial-dot"></span>
+            <span class="testimonial-dot"></span>
+            <span class="testimonial-dot"></span>
+            <span class="testimonial-dot"></span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ============================================================
+     PARTNER LOGOS
+     Your existing partner section starts AFTER this section.
+     ============================================================ -->
+
+
+<!-- Gift Page -->
+<!-- <section class="plans" id="plans">
+  <video class="plans-video" autoplay muted loop playsinline poster="assets/images/plans-poster.jpg">
+    <source src="assets/video/gift-bg.mp4" type="video/mp4">
+  </video>
+  <div class="plans-video-overlay"></div>
+ 
+  <div class="plans-inner"> 
+
+
+
+    <div class="section-header reveal-up plans-sticky">
+      <span class="hero-tag">What You Get</span>
+      <h2>Add value to your gym membership</h2>
+      <p>Everything your gym needs to attract, convert, and retain members — bundled into one program.</p>
+    </div>
+
+    <div class="plans-grid">
+
+      <div class="plan-reveal reveal-right">
+    <div class="glass-card plan-card">
+      <div class="plan-icon">🎁</div>
+      <h3>GIFTS ON SIGNUP TO EVERY MEMBER</h3>
+      <ul class="plan-list">
+        <li>Increase conversion rates by offering free gifts</li>
+        <li>You don't have to offer cash discounts, thus high savings</li>
+      </ul> 
+    </div>
+    </div>
+
+    <div class="plan-reveal">
+    <div class="glass-card plan-card featured">
+      <div class="plan-badge">Most Popular</div>
+      <div class="plan-icon">🏷️</div>
+      <h3>DISCOUNT VOUCHERS ON SIGNING UP</h3>
+      <ul class="plan-list">
+        <li>All your members get many discount coupons where they can save thousands of rupees</li>
+        <li>Members get new coupons every month throughout the period of their membership</li>
+      </ul>
+    </div>
+    </div>
+
+    <div class="plan-reveal">
+    <div class="glass-card plan-card">
+      <div class="plan-icon">💰</div>
+      <h3>CASH REWARDS FOR GYM OWNERS</h3>
+      <ul class="plan-list">
+        <li>Sales based incentives to Gym Owners</li>
+        <li>Weekly &amp; Monthly lucky draws for all eligible Gym Owners</li>
+        <li>64 opportunities in a year to get incentives upto ₹10,000</li>
+      </ul>
+    </div>
+    </div>
+
+    <div class="plan-reveal">
+    <div class="glass-card plan-card">
+      <div class="plan-icon">⚙️</div>
+      <h3>INDIA'S #1 SOFTWARE TOTALLY FREE!</h3>
+      <ul class="plan-list">
+        <li>Totally complimentary — no upfront cost, no recurring fees</li>
+        <li>Manage your gym efficiently with feature-loaded, easy-to-use software</li>
+        <li>Secure data on AWS Server</li>
+      </ul>
+    </div>
+    </div>
+
+  </div>
+</section> -->
+<!-- HOW IT WORKS -->
+<!-- HOW IT WORKS -->
+<!-- HOW IT WORKS -->
+
+
+
+<!-- <section class="business-booster-page">
+
+    <video class="kiosk-video" autoplay muted playsinline>
+        <source src="assets/video/kiosk.mp4" type="video/mp4">
+    </video>
+
+    <div class="video-overlay"></div>
+
+    <div class="content-layer">
+
+        <div class="hero-copy">
+
+            <h2>Your Heading</h2>
+
+            <p>Your description goes here later.</p>
+
+        </div>
+
+    </div>
+
+</section> -->
+
+<!-- <section class="business-content">
+
+   <div class="hero-copy">
+
+    <span class="section-tag">PRODUCT</span>
+
+    <h2>
+        Everything your gym<br>
+        needs in one place.
+    </h2>
+
+    <p>
+        Add your description here later.
+    </p>
+
+</div>
+
+<div class="feature-grid">
+
+    <div class="feature-card">
+        <div class="feature-icon">01</div>
+        <h3>Fast</h3>
+        <p>Your text later.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">02</div>
+        <h3>Smart</h3>
+        <p>Your text later.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">03</div>
+        <h3>Powerful</h3>
+        <p>Your text later.</p>
+    </div>
+
+</div>
+
+</section> -->
+
+
+
+
+
+
+
+<!-- ................................................................... -->
+ 
+<!-- ........................................................... -->
+<!-- ............................................................... -->
+<!-- OUR TEAM -->
+<!-- <section class="team" id="team">
+  <div class="section-header reveal-up">
+    <span class="hero-tag">Meet The Squad</span>
+    <h2>Our Team</h2>
+    <p>The people behind the results.</p>
+  </div>
+
+  <div class="team-grid">
+
+    <div class="team-card" style="--float-delay:0.0s;">
+      <div class="team-photo-wrap">
+        <div class="team-photo-inner">
+          <div class="team-photo"><img src="assets/image/aditya.jpeg" alt="Team member 1"></div>
+        </div>
+      </div>
+      <h3 class="team-name">Name</h3>
+      <p class="team-role">Role</p>
+    </div>
+
+    <div class="team-card" style="--float-delay:0.3s;">
+      <div class="team-photo-wrap">
+        <div class="team-photo-inner">
+          <div class="team-photo"><img src="assets/image/team2.jpg" alt="Team member 2"></div>
+        </div>
+      </div>
+      <h3 class="team-name">Name</h3>
+      <p class="team-role">Role</p>
+    </div>
+
+    <div class="team-card" style="--float-delay:0.6s;">
+      <div class="team-photo-wrap">
+        <div class="team-photo-inner">
+          <div class="team-photo"><img src="assets/image/team3.jpg" alt="Team member 3"></div>
+        </div>
+      </div>
+      <h3 class="team-name">Name</h3>
+      <p class="team-role">Role</p>
+    </div>
+
+    <div class="team-card" style="--float-delay:0.9s;">
+      <div class="team-photo-wrap">
+        <div class="team-photo-inner">
+          <div class="team-photo"><img src="assets/image/team4.jpg" alt="Team member 4"></div>
+        </div>
+      </div>
+      <h3 class="team-name">Name</h3>
+      <p class="team-role">Role</p>
+    </div>
+
+    <div class="team-card" style="--float-delay:1.2s;">
+      <div class="team-photo-wrap">
+        <div class="team-photo-inner">
+          <div class="team-photo"><img src="assets/image/team5.jpg" alt="Team member 5"></div>
+        </div>
+      </div>
+      <h3 class="team-name">Name</h3>
+      <p class="team-role">Role</p>
+    </div>
+
+    <div class="team-card" style="--float-delay:0.0s;">
+      <div class="team-photo-wrap">
+        <div class="team-photo-inner">
+          <div class="team-photo"><img src="assets/image/team6.jpg" alt="Team member 6"></div>
+        </div>
+      </div>
+      <h3 class="team-name">Name</h3>
+      <p class="team-role">Role</p>
+    </div>
+
+    <div class="team-card" style="--float-delay:0.3s;">
+      <div class="team-photo-wrap">
+        <div class="team-photo-inner">
+          <div class="team-photo"><img src="assets/image/team7.jpg" alt="Team member 7"></div>
+        </div>
+      </div>
+      <h3 class="team-name">Name</h3>
+      <p class="team-role">Role</p>
+    </div>
+
+    <div class="team-card" style="--float-delay:0.6s;">
+      <div class="team-photo-wrap">
+        <div class="team-photo-inner">
+          <div class="team-photo"><img src="assets/image/team8.jpg" alt="Team member 8"></div>
+        </div>
+      </div>
+      <h3 class="team-name">Name</h3>
+      <p class="team-role">Role</p>
+    </div>
+
+    <div class="team-card" style="--float-delay:0.9s;">
+      <div class="team-photo-wrap">
+        <div class="team-photo-inner">
+          <div class="team-photo"><img src="assets/image/team9.jpg" alt="Team member 9"></div>
+        </div>
+      </div>
+      <h3 class="team-name">Name</h3>
+      <p class="team-role">Role</p>
+    </div>
+
+    <div class="team-card" style="--float-delay:1.2s;">
+      <div class="team-photo-wrap">
+        <div class="team-photo-inner">
+          <div class="team-photo"><img src="assets/image/team10.jpg" alt="Team member 10"></div>
+        </div>
+      </div>
+      <h3 class="team-name">Name</h3>
+      <p class="team-role">Role</p>
+    </div>
+
+  </div>
+</section> -->
+
+
+<!-- PARTNER LOGO -->
+<section class="partners">
+  <p class="partners-label">Our Value Addition Partners</p>
+  <div class="marquee">
+    <div class="marquee-track">
+      <!-- <img src="assets/images/partner1.png" alt="Partner logo"> 
+      <img src="assets/images/partner2.png" alt="Partner logo">
+      <img src="assets/images/partner3.png" alt="Partner logo">
+      <img src="assets/images/partner4.png" alt="Partner logo"> -->
+      <img src="assets/image/the-club.png" alt="The Club - Journey of Fitness">
+      <img src="assets/image/royal-fitness.jpg" alt="Royal Fitness Club">
+      <img src="assets/image/dna360-fitness.jpg" alt="DNA 360 Fitness - Pro Human Evolution">
+      <img src="assets/image/wellness-club-gym.jpg" alt="The Wellness Club Gym Xpress">
+      <img src="assets/image/hunt-pump.jpg" alt="Hunt Pump Strength and Cardio">
+      <img src="assets/image/fit24-fitness.jpg" alt="Fit 24 Fitness">
+      <img src="assets/image/golds-gym.png" alt="Gold's Gym">
+      <img src="assets/image/urbounce-gym.png" alt="Urbounce Gym - Making India Fitter">
+      <img src="assets/image/the-club-gurugram.png" alt="The Club Gurugram - Journey of Fitness">
+      <img src="assets/image/physcgym.png" alt="PhyscGym by Sangram B Chougule">
+      <img src="assets/image/energym.png" alt="EnergyM Fitness | Spa">
+      <img src="assets/image/fitness-zone.png" alt="Fitness Zone">
+      <img src="assets/image/danzofit.jpg" alt="DanzoFit - The Happiest Workout in Town">
+      <img src="assets/image/kris-gethin-gyms.png" alt="Kris Gethin Gyms - Time to Transform">
+      <img src="assets/image/fitness-365.png" alt="Fitness 365 - Committed to Be Fit">
+      <img src="assets/image/f-gym.png" alt="f. GYM">
+      <img src="assets/image/royal-fitness-2.jpg" alt="Royal Fitness">
+      <img src="assets/image/square-fitness-club.png" alt="Square Fitness Club">
+      <img src="assets/image/being-strong.png" alt="Being Strong">
+      <img src="assets/image/revive-fitness-club.png" alt="Revive Fitness Club">
+      <img src="assets/image/md-fitness.png" alt="MD Fitness">
+      <img src="assets/image/the-pack-gym.png" alt="The Pack Gym & Crossfit">
+      <img src="assets/image/nitro-gym.png" alt="Nitro Redefining Fitness">
+      <img src="assets/image/dynamo-fitness.png" alt="Dynamo Fitness">
+      <img src="assets/image/musclemax-fitness.png" alt="MuscleMax Fitness">
+      <!-- duplicate the same set once more for a seamless loop -->
+      <!-- <img src="assets/images/partner1.png" alt="Partner logo">
+      <img src="assets/images/partner2.png" alt="Partner logo">
+      <img src="assets/images/partner3.png" alt="Partner logo">
+      <img src="assets/images/partner4.png" alt="Partner logo"> -->
+      <img src="assets/image/the-club.png" alt="The Club - Journey of Fitness">
+      <img src="assets/image/royal-fitness.jpg" alt="Royal Fitness Club">
+      <img src="assets/image/dna360-fitness.jpg" alt="DNA 360 Fitness - Pro Human Evolution">
+      <img src="assets/image/wellness-club-gym.jpg" alt="The Wellness Club Gym Xpress">
+      <img src="assets/image/hunt-pump.jpg" alt="Hunt Pump Strength and Cardio">
+      <img src="assets/image/fit24-fitness.jpg" alt="Fit 24 Fitness">
+      <img src="assets/image/golds-gym.png" alt="Gold's Gym">
+      <img src="assets/image/urbounce-gym.png" alt="Urbounce Gym - Making India Fitter">
+      <img src="assets/image/the-club-gurugram.png" alt="The Club Gurugram - Journey of Fitness">
+      <img src="assets/image/physcgym.png" alt="PhyscGym by Sangram B Chougule">
+      <img src="assets/image/energym.png" alt="EnergyM Fitness | Spa">
+      <img src="assets/image/fitness-zone.png" alt="Fitness Zone">
+      <img src="assets/image/danzofit.jpg" alt="DanzoFit - The Happiest Workout in Town">
+      <img src="assets/image/kris-gethin-gyms.png" alt="Kris Gethin Gyms - Time to Transform">
+      <img src="assets/image/fitness-365.png" alt="Fitness 365 - Committed to Be Fit">
+      <img src="assets/image/f-gym.png" alt="f. GYM">
+      <img src="assets/image/royal-fitness-2.jpg" alt="Royal Fitness">
+      <img src="assets/image/square-fitness-club.png" alt="Square Fitness Club">
+      <img src="assets/image/being-strong.png" alt="Being Strong">
+      <img src="assets/image/revive-fitness-club.png" alt="Revive Fitness Club">
+      <img src="assets/image/md-fitness.png" alt="MD Fitness">
+      <img src="assets/image/the-pack-gym.png" alt="The Pack Gym & Crossfit">
+      <img src="assets/image/nitro-gym.png" alt="Nitro Redefining Fitness">
+      <img src="assets/image/dynamo-fitness.png" alt="Dynamo Fitness">
+      <img src="assets/image/musclemax-fitness.png" alt="MuscleMax Fitness">
+    </div>
+  </div>
+</section>
+<!-- ............................................................. -->
+<a href="#plans" class="scroll-indicator" aria-label="Scroll down">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <path d="M12 5v14M5 12l7 7 7-7"/>
+  </svg>
+</a>
+<!-- ......................................................... -->
+<footer class="footer">
+  <div class="footer-container">
+
+   <div class="footer-brand">
+  <a href="#" class="logo">GYMSHIM</a>
+  <p>Smart solutions to grow your gym business — more walk-ins, easier conversions, better retention.</p>
+ 
+<div class="footer-socials">
+  <a href="https://www.linkedin.com/company/gymshim/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+  <a href="https://www.facebook.com/GymshimSolutions" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+  <a href="https://www.instagram.com/gymshim_gos?utm_source=ig_web_button_share_sheet&igsi=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+</div>
+    </div>
+
+    <div class="footer-links">
+      <h4>Company</h4>
+     
+      <a href="workout.html">Workout+</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Services</h4>
+      <a href="workout.html">Workout+</a>
+     <a href="sales-kiosk.html">Sales Kiosk</a>
+         <a href="gos.html">GOS(Gym Operating System)</a>
+      <a href="digital-marketing.html">Advertisement</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Contact</h4>
+      <a href="tel:+918657901008">+91 8657901008</a>
+      <!-- <a href="tel:+917276160009">+91 7276160009</a> -->
+     <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+
+  </div>
+
+  
+  <div class="footer-bottom">
+    <p>© 2026 Fitlyberty Pvt Ltd. All rights reserved.</p>
+  </div>
+</footer>
+<!-- ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, -->
+
+
+    
+     <!-- <script src="script.js"></script> -->
+
+
+            <div class="booking-modal-overlay" id="bookingModalOverlay" aria-hidden="true"><canvas id="bookingThreeCanvas"></canvas><div class="booking-modal-box" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle"><button class="booking-modal-close" id="bookingModalClose" aria-label="Close">&times;</button><div class="booking-modal-head"><h2 id="bookingModalTitle">Book a Demo</h2><p id="bookingModalSubtitle">Choose a demo type to get started.</p></div><div class="booking-step-indicator"><span class="step-dot active" id="stepDot1">1</span><span class="step-label active" id="stepLabel1">Type</span><span class="step-line" id="stepLine1"></span><span class="step-dot" id="stepDot2">2</span><span class="step-label" id="stepLabel2">Location</span><span class="step-line" id="stepLine2"></span><span class="step-dot" id="stepDot3">3</span><span class="step-label" id="stepLabel3">Date &amp; Time</span><span class="step-line" id="stepLine3"></span><span class="step-dot" id="stepDot4">4</span><span class="step-label" id="stepLabel4">Details</span></div><div class="booking-step-panel" data-step-panel="1"><h3 class="demo-type-heading">Select Demo Type</h3><div class="demo-type-grid" id="demoTypeGrid"><button class="demo-type-card" data-demo-type="CRM Gos" type="button"><span class="demo-type-icon">&#x1F4CB;</span><span class="demo-type-name">CRM GOS</span><span class="demo-type-desc">Manage leads, members &amp; follow-ups</span></button><button class="demo-type-card" data-demo-type="Workout+ Kiosk" type="button"><span class="demo-type-icon">&#x1F4AA;</span><span class="demo-type-name">Workout+ Kiosk</span><span class="demo-type-desc">Smart workout tracking &amp; scheduling</span></button><button class="demo-type-card" data-demo-type="Sales Kiosk" type="button"><span class="demo-type-icon">&#x1F4B0;</span><span class="demo-type-name">Sales Kiosk</span><span class="demo-type-desc">Boost sales with interactive displays</span></button><button class="demo-type-card" data-demo-type="Advertisement" type="button"><span class="demo-type-icon">&#x1F4FA;</span><span class="demo-type-name">Advertisement</span><span class="demo-type-desc">Digital signage &amp; promotional content</span></button></div><div class="booking-step-actions"><button class="btn-primary next-btn single-action" id="toStep2FromType" type="button" disabled>Continue</button></div></div><div class="booking-step-panel" data-step-panel="2" hidden><div class="location-form"><label>State *<select name="state" id="bookingState" required><option value="" disabled selected>Select your state</option></select></label><label>City *<select name="city" id="bookingCity" required disabled><option value="" disabled selected>Select your city</option></select></label></div><div class="booking-step-actions"><button class="btn-secondary" id="backToStep1FromLocation" type="button">Back</button><button class="btn-primary next-btn" id="toStep3FromLocation" type="button" disabled>Continue</button></div></div><div class="booking-step-panel" data-step-panel="3" hidden><div class="booking-modal-grid"><div class="calendar-panel"><div class="calendar-nav"><button class="calendar-nav-btn" id="prevMonthBtn" type="button">&#8249;</button><span class="calendar-month-label" id="calendarMonthLabel"></span><button class="calendar-nav-btn" id="nextMonthBtn" type="button">&#8250;</button></div><div class="calendar-weekdays"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span></div><div class="calendar-grid" id="calendarGrid"></div></div><div class="details-panel"><h3>Selected</h3><p class="selected-date-label placeholder" id="selectedDateLabel">Choose a date to see open times</p><div class="time-slot-grid" id="timeSlotGrid"></div></div></div><div class="booking-step-actions"><button class="btn-secondary" id="backToStep2FromTime" type="button">Back</button><button class="btn-primary next-btn" id="toStep4FromTime" type="button" disabled>Continue</button></div></div><div class="booking-step-panel" data-step-panel="4" hidden><div class="booking-modal-grid"><div class="form-panel"><form class="login-form" id="bookingForm" novalidate><label>Name *<input type="text" name="name" id="bookingName" required></label><label>Email *<input type="email" name="email" id="bookingEmail" required></label><label>Phone Number *<div class="phone-input"><span class="phone-code">+91</span><input type="tel" name="phone" id="bookingPhone" required placeholder="98765 43210"></div></label><label>Gym Name<input type="text" name="gymName" id="bookingGymName"></label></form></div><div class="booking-details-panel"><h3>Booking Details</h3><p class="booking-summary-title" id="bookingSummaryType">Online Demo</p><p class="booking-summary-location" id="bookingSummaryLocation"></p><p class="selected-date-label" id="bookingSummaryDateTime"></p><span class="detail-pill" id="bookingSummaryPill">30 min</span><div class="booking-summary-meta"><p>Online Meetup (Google Meet)</p><p>Gymshim</p><p>30 minutes</p></div><button class="details-toggle" id="detailsToggleBtn" type="button"><span id="detailsToggleText">More details</span> <span class="chevron">&#9662;</span></button><div class="details-expand" id="detailsExpand"><p>Duration: 30 minutes</p><p>Format: In-person at your gym, or video call</p><p>Free - no card required</p></div><p class="booking-agreement">By completing your booking, you agree to receive related phone notifications.</p><button class="btn-primary next-btn" id="submitBookingBtn" type="button">Book Now</button></div></div><div class="booking-step-actions"><button class="btn-secondary single-action" id="backToStep3FromDetails" type="button">Back</button></div></div><div class="booking-success" id="bookingSuccess"><div class="booking-success-icon">&#10003;</div><h3>You are booked!</h3><p id="bookingSuccessDetail">We will see you then. A confirmation has been sent to your email.</p><a class="btn-primary google-calendar-link" id="googleCalendarLink" href="#" target="_blank" rel="noopener">&#x1F4C5; Add to Google Calendar</a></div></div></div>
+
+<script src="script.js"></script>
+<script src="gos-showcase.js"></script>
+<script src="booking-locations.js"></script>
+<script src="booking.js"></script>
+
+<!-- ═══ Book a Demo Popup ═══ -->
+<div class="demo-popup-overlay" id="demoPopupOverlay">
+  <div class="demo-popup-box" id="demoPopupBox">
+    <button class="demo-popup-close" id="demoPopupClose" aria-label="Close">&times;</button>
+    <div class="demo-popup-glow"></div>
+    <div class="demo-popup-content">
+      <div class="demo-popup-badge">🔥 Limited Offer</div>
+      <h2 class="demo-popup-title">Book Your <span class="accent">Free Demo</span></h2>
+      <p class="demo-popup-desc">See how Gymshim can boost your gym memberships by 3x. No commitment required.</p>
+      <ul class="demo-popup-perks">
+        <li>✓ 30-min live walkthrough</li>
+        <li>✓ Custom setup for your gym</li>
+        <li>✓ Get results in just 7 days</li>
+      </ul>
+      <button class="demo-popup-btn" id="demoPopupBtn">Book a Demo →</button>
+      <p class="demo-popup-note">Join 500+ gym owners already growing with Gymshim</p>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var popup = document.getElementById('demoPopupOverlay');
+  var popupBox = document.getElementById('demoPopupBox');
+  var closeBtn = document.getElementById('demoPopupClose');
+  var bookBtn = document.getElementById('demoPopupBtn');
+  if (!popup) return;
+
+  var shown = false;
+  var heroEl = document.querySelector('.hero');
+  var section2 = document.querySelector('.workout-showcase');
+
+  function showPopup() {
+    if (shown) return;
+    shown = true;
+    popup.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function hidePopup() {
+    popup.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  /* Close handlers */
+  closeBtn.addEventListener('click', hidePopup);
+  popup.addEventListener('click', function (e) {
+    if (e.target === popup) hidePopup();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && popup.classList.contains('active')) hidePopup();
+  });
+
+  /* Open booking modal when clicking Book a Demo */
+  bookBtn.addEventListener('click', function () {
+    hidePopup();
+    /* Trigger the existing booking modal's openModal via link click */
+    var bookingLink = document.querySelector('a[href="booking.html"]');
+    if (bookingLink) bookingLink.click();
+  });
+
+  /* ── Trigger 1: 5-second timer on hero section ── */
+  var heroTimer = null;
+
+  function startHeroTimer() {
+    if (shown) return;
+    heroTimer = setTimeout(function () {
+      showPopup();
+    }, 5000);
+  }
+
+  function clearHeroTimer() {
+    if (heroTimer) { clearTimeout(heroTimer); heroTimer = null; }
+  }
+
+  /* Track if user is on hero section */
+  if (heroEl) {
+    var heroObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          startHeroTimer();
+        } else {
+          clearHeroTimer();
+        }
+      });
+    }, { threshold: 0.5 });
+    heroObs.observe(heroEl);
+  }
+
+  /* ── Trigger 2: Scroll to 2nd section (Workout+) ── */
+  if (section2) {
+    var sectionObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          showPopup();
+          clearHeroTimer();
+        }
+      });
+    }, { threshold: 0.3 });
+    sectionObs.observe(section2);
+  }
+})();
+</script>
+</body>
+</html>
